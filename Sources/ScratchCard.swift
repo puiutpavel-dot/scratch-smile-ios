@@ -487,8 +487,9 @@ struct TicketScreen: View {
         return message
     }
 
-    /// Cele 20 de mesaje (glume și sfaturi), în limba telefonului: cheile msg.0 … msg.19.
-    static let losingMessageCount = 20
+    /// Cele 120 de mesaje, în limba telefonului: cheile msg.0 … msg.119.
+    /// Primele 20 sunt glume și sfaturi; următoarele 100 sunt vorbe despre noroc, originale, plus proverbe vechi.
+    static let losingMessageCount = 120
     static var losingMessages: [String] {
         (0..<losingMessageCount).map { L("msg.\($0)") }
     }
